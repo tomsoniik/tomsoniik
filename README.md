@@ -16,7 +16,6 @@ Open to work.
 
 **[FragHub](https://hub.fragujemy.com)** – website for the Fragujemy CS servers: rankings, bans, bug reports, forum. PHP, JS. Private repo.
 
-**[Steam Group Tags](https://github.com/tomsoniik/Steam-Group-Chrome-Extention)** – browser extension for Steam groups: tags next to names, one-click join, duplicate finder, bulk leave. JavaScript.
 
 **[Untmatica](https://github.com/tomsoniik/planturned)** – Unturned base planner, 2D editor + 3D walkthrough. Next.js, TypeScript. [Demo](https://base-planner-unturned.vercel.app)
 
