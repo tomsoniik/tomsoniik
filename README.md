@@ -20,7 +20,6 @@ Open to work.
 
 **[Untmatica](https://github.com/tomsoniik/planturned)** – Unturned base planner, 2D editor + 3D walkthrough. Next.js, TypeScript. [Demo](https://base-planner-unturned.vercel.app)
 
-**[AutoMessageChat](https://github.com/tomsoniik/AutoMessageChat)** – CS2 plugin for chat messages. C#.
 
 ### Stack
 
