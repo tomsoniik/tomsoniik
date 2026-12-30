@@ -1,44 +1,35 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light-v2.svg">
-    <img src="assets/banner-dark.svg" alt="tomson, Front-end Developer & UI/UX Designer co-creator of FragHub" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+    <img src="assets/header-dark.svg" alt="tomson, Front-end Developer and UI Designer" width="100%">
   </picture>
 </p>
 
-I'm Tomek, 19, from Poland. I've been building for the web for about a year, mostly with HTML, CSS and JavaScript. Most of what I know comes from co-creating FragHub.
+<p align="center">
+  I'm Tomek, 19, from Poland. I make websites and tools for games.<br>
+  <b>Open to work.</b> Discord: <code>tomsoncs</code>
+</p>
 
-I recently started learning React, Next.js and Tailwind, and I work with AI coding assistants as part of my web dev workflow.
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <br>
+      <a href="https://hub.fragujemy.com"><img src="assets/fraghub.png" alt="FragHub logo" width="72"></a>
+      <h3><a href="https://hub.fragujemy.com">FragHub</a></h3>
+      <p>Website for the Fragujemy CS servers. Rankings, bans, demos, skinchanger, player profiles.</p>
+      <p><code>PHP</code> <code>JavaScript</code></p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <br>
+      <a href="https://base-planner-unturned.vercel.app"><img src="assets/untmatica.png" alt="Untmatica logo" width="72"></a>
+      <h3><a href="https://base-planner-unturned.vercel.app">Untmatica</a></h3>
+      <p>Base planner for Unturned. Draw your base in 2D, then walk around it in 3D. <a href="https://github.com/tomsoniik/Planturned">Code</a></p>
+      <p><code>Next.js</code> <code>TypeScript</code></p>
+    </td>
+  </tr>
+</table>
 
-Open to work.
-
-### Projects
-
-**[FragHub](https://hub.fragujemy.com)** – website for the Fragujemy CS servers: rankings, bans, bug reports, forum. PHP, JS. Private repo.
-
-
-**[Untmatica](https://github.com/tomsoniik/planturned)** – Unturned base planner, 2D editor + 3D walkthrough. Next.js, TypeScript. [Demo](https://base-planner-unturned.vercel.app)
-
-
-### Stack
-
-**Day to day**<br>
-<img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JavaScript" />
-
-**Learning now**<br>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" alt="React, Next.js, Tailwind CSS" />
-
-**Also worked with**<br>
-<img src="https://skillicons.dev/icons?i=php,ts,cs,py,git" alt="PHP, TypeScript, C#, Python, Git" />
-
-### Contact
-
-Discord: `tomsoncs`
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tomsoniik/tomsoniik/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tomsoniik/tomsoniik/output/github-contribution-grid-snake.svg">
-  <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/tomsoniik/tomsoniik/output/github-contribution-grid-snake.svg">
-</picture>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,php,ts,cs,py,git" alt="HTML, CSS, JavaScript, React, Next.js, Tailwind CSS, PHP, TypeScript, C#, Python, Git">
+</p>
